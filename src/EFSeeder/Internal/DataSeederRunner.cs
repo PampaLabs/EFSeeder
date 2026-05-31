@@ -21,7 +21,7 @@ internal class DataSeederRunner<TContext>
 
         var seeder = seederFactory();
 
-        if (_context.Database.CurrentTransaction is null)
+        if (_context.Database.CurrentTransaction is null && _context.Database.IsRelational())
         {
             await using var transaction = await _context.Database.BeginTransactionAsync(CancellationToken.None);
 
