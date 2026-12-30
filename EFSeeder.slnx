@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/EFSeeder/EFSeeder.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/EFSeeder.Test/EFSeeder.Test.csproj" />
+  </Folder>
+</Solution>
