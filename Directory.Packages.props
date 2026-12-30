@@ -1,42 +1,56 @@
 <Project>
 
-  <PropertyGroup>
-    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
-  </PropertyGroup>
+    <PropertyGroup>
+        <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    </PropertyGroup>
 
-  <ItemGroup Condition="'$(TargetFramework)' == 'net8.0'">
-    <PackageVersion Include="Microsoft.EntityFrameworkCore" Version="8.0.26" />
-    <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.26" />
-    <PackageVersion Include="Microsoft.EntityFrameworkCore.Relational" Version="8.0.26" />
-    <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.26" />
-  </ItemGroup>
+    <PropertyGroup>
+        <DotNetV8>8.0.34</DotNetV8>
+        <DotNetV9>9.0.23</DotNetV9>
+        <DotNetV10>10.0.16</DotNetV10>
+        <DotNetV11>11.0.1</DotNetV11>
+    </PropertyGroup>
 
-  <ItemGroup Condition="'$(TargetFramework)' == 'net9.0'">
-    <PackageVersion Include="Microsoft.EntityFrameworkCore" Version="9.0.15" />
-    <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.15" />
-    <PackageVersion Include="Microsoft.EntityFrameworkCore.Relational" Version="9.0.15" />
-    <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.15" />
-  </ItemGroup>
+    <ItemGroup Condition="'$(TargetFramework)' == 'net8.0'">
+        <PackageVersion Include="Microsoft.EntityFrameworkCore" Version="$(DotNetV8)" />
+        <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="$(DotNetV8)" />
+        <PackageVersion Include="Microsoft.EntityFrameworkCore.Relational" Version="$(DotNetV8)" />
+        <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="$(DotNetV8)" />
+    </ItemGroup>
 
-  <ItemGroup Condition="'$(TargetFramework)' == 'net10.0'">
-    <PackageVersion Include="Microsoft.EntityFrameworkCore" Version="10.0.6" />
-    <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.6" />
-    <PackageVersion Include="Microsoft.EntityFrameworkCore.Relational" Version="10.0.6" />
-    <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.6" />
-  </ItemGroup>
+    <ItemGroup Condition="'$(TargetFramework)' == 'net9.0'">
+        <PackageVersion Include="Microsoft.EntityFrameworkCore" Version="$(DotNetV9)" />
+        <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="$(DotNetV9)" />
+        <PackageVersion Include="Microsoft.EntityFrameworkCore.Relational" Version="$(DotNetV9)" />
+        <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="$(DotNetV9)" />
+    </ItemGroup>
 
-  <ItemGroup>
-    <PackageVersion Include="coverlet.collector" Version="10.0.0" />
-    <PackageVersion Include="FluentAssertions" Version="7.2.2" />
-    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.4.0" />
-    <PackageVersion Include="Testcontainers" Version="4.11.0" />
-    <PackageVersion Include="Testcontainers.MsSql" Version="4.11.0" />
-    <PackageVersion Include="xunit" Version="2.9.3" />
-    <PackageVersion Include="xunit.runner.visualstudio" Version="3.1.5" />
-  </ItemGroup>
+    <ItemGroup Condition="'$(TargetFramework)' == 'net10.0'">
+        <PackageVersion Include="Microsoft.EntityFrameworkCore" Version="$(DotNetV10)" />
+        <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="$(DotNetV10)" />
+        <PackageVersion Include="Microsoft.EntityFrameworkCore.Relational" Version="$(DotNetV10)" />
+        <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="$(DotNetV10)" />
+    </ItemGroup>
 
-  <ItemGroup>
-    <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="10.0.0" />
-  </ItemGroup>
+    <ItemGroup Condition="'$(TargetFramework)' == 'net11.0'">
+        <PackageVersion Include="Microsoft.EntityFrameworkCore" Version="$(DotNetV11)" />
+        <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="$(DotNetV11)" />
+        <PackageVersion Include="Microsoft.EntityFrameworkCore.Relational" Version="$(DotNetV11)" />
+        <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="$(DotNetV11)" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageVersion Include="coverlet.collector" Version="10.1.1" />
+        <PackageVersion Include="FluentAssertions" Version="7.2.2" />
+        <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
+        <PackageVersion Include="Testcontainers" Version="4.17.0" />
+        <PackageVersion Include="Testcontainers.MsSql" Version="4.17.0" />
+        <PackageVersion Include="xunit" Version="2.9.3" />
+        <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="10.0.405" />
+    </ItemGroup>
 
 </Project>
